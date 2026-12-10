@@ -47,24 +47,25 @@ a { color: var(--c-accent); }
 
 /* Board and cards */
 .board { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: var(--gap); }
-.card { position: relative; }
+.card { position: relative; display: flex; }
 .card__face {
-  display: flex; flex-direction: column; width: 100%; padding: 0; border: 2px solid transparent;
+  display: flex; flex-direction: column; width: 100%; flex: 1; padding: 0; border: 2px solid transparent;
   background: var(--c-surface); border-radius: var(--radius-sm); overflow: hidden; box-shadow: var(--shadow);
   cursor: pointer; transition: transform 0.15s, filter 0.2s, opacity 0.2s;
 }
 .card__img { width: 100%; aspect-ratio: 1; object-fit: cover; display: block; background: var(--c-border); }
 .card__name {
-  font-size: 0.72rem; font-weight: 600; line-height: 1.15; padding: 4px 3px 5px; min-height: 2.5em;
+  font-size: 0.68rem; font-weight: 600; line-height: 1.15; padding: 4px 28px 4px 3px; min-height: 2.9em; flex: 1;
   display: flex; align-items: center; justify-content: center; text-align: center; hyphens: auto;
 }
 @media (min-width: 600px) { .card__name { font-size: 0.85rem; } }
+/* The "?" sits in the name strip below the photo, so it never covers the dog. */
 .card__info {
-  position: absolute; top: 4px; right: 4px; width: 28px; height: 28px; border-radius: 50%;
-  border: none; background: rgba(255, 255, 255, 0.92); color: var(--c-primary); font-weight: 800;
-  box-shadow: var(--shadow); cursor: pointer; padding: 0; line-height: 28px;
+  position: absolute; bottom: 5px; right: 5px; width: 26px; height: 26px; border-radius: 50%;
+  border: 1px solid var(--c-border); background: var(--c-bg); color: var(--c-primary); font-weight: 800;
+  cursor: pointer; padding: 0; line-height: 24px;
 }
-.card__info::after { content: ''; position: absolute; inset: -8px; } /* bigger touch target */
+.card__info::after { content: ''; position: absolute; inset: -8px -4px -4px -8px; } /* bigger touch target */
 .card--selected .card__face { border-color: var(--c-primary); transform: scale(1.04); }
 .card--flipped .card__face { filter: grayscale(1); opacity: 0.35; background: var(--c-flipped); }
 .card__cross {

@@ -19,3 +19,9 @@ npm run validate:packs # tartalomcsomagok ellenőrzése
 ```
 
 A felépítést és az új állatcsomagok hozzáadását lásd: [docs/architecture.md](docs/architecture.md).
+
+## Telefonon való futtatás (GitHub Pages)
+
+A `main` ágra érkező minden változás után a `.github/workflows/pages.yml` felépíti és kiteszi az appot. Egyszeri beállítás: a repóban **Settings → Pages → Build and deployment → Source: GitHub Actions**. A cím: `https://<felhasznalo>.github.io/kutyas-ki-kicsoda/`. Telefonon nyisd meg a címet, majd a böngésző menüjéből „Hozzáadás a főképernyőhöz” / „Telepítés”; az első betöltés után offline is megy.
+
+Helyi próba ugyanazon a wifin: `npm run build -w apps/web && npm run preview -w apps/web -- --host`.

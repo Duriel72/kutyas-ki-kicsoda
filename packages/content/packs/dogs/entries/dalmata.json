@@ -3,6 +3,14 @@
   "name": {
     "hu": "Dalmata"
   },
+  "image": {
+    "file": "images/dalmata.jpg",
+    "title": "Sun Dog Dalmatian.jpg",
+    "author": "Bradlien",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sun_Dog_Dalmatian.jpg"
+  },
   "facts": {
     "size": "nagy",
     "origin": "Horvátország (Dalmácia)",

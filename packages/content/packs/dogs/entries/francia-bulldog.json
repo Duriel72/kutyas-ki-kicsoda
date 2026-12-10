@@ -3,6 +3,14 @@
   "name": {
     "hu": "Francia bulldog"
   },
+  "image": {
+    "file": "images/francia-bulldog.jpg",
+    "title": "2008-07-28 Dog at Frolick Field.jpg",
+    "author": "Ildar Sagdejev (Specious)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"
+  },
   "facts": {
     "size": "kicsi",
     "origin": "Franciaország",

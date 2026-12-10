@@ -3,6 +3,14 @@
   "name": {
     "hu": "Puli"
   },
+  "image": {
+    "file": "images/puli.jpg",
+    "title": "PuliBlack wb.jpg",
+    "author": "Original uploader was Elf at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PuliBlack_wb.jpg"
+  },
   "facts": {
     "size": "közepes",
     "origin": "Magyarország",

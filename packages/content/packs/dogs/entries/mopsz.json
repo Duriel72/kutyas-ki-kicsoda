@@ -3,6 +3,14 @@
   "name": {
     "hu": "Mopsz"
   },
+  "image": {
+    "file": "images/mopsz.jpg",
+    "title": "Mops oct09 cropped2.jpg",
+    "author": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work: Anka Friedrich",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+  },
   "facts": {
     "size": "kicsi",
     "origin": "Kína",

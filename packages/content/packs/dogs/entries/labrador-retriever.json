@@ -3,6 +3,14 @@
   "name": {
     "hu": "Labrador retriever"
   },
+  "image": {
+    "file": "images/labrador-retriever.jpg",
+    "title": "Labrador on Quantock (2175262184).jpg",
+    "author": "IDS.photos from Tiverton, UK",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Labrador_on_Quantock_(2175262184).jpg"
+  },
   "facts": {
     "size": "nagy",
     "origin": "Kanada (Új-Fundland), fajtává az Egyesült Királyságban vált",

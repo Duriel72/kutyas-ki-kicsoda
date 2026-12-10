@@ -3,6 +3,14 @@
   "name": {
     "hu": "Mudi"
   },
+  "image": {
+    "file": "images/mudi.jpg",
+    "title": "Hondenras Mudi.jpg",
+    "author": "Vulpes at Dutch Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Hondenras_Mudi.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hondenras_Mudi.jpg"
+  },
   "facts": {
     "size": "közepes",
     "origin": "Magyarország",

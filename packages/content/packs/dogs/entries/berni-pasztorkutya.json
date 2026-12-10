@@ -3,6 +3,14 @@
   "name": {
     "hu": "Berni pásztorkutya"
   },
+  "image": {
+    "file": "images/berni-pasztorkutya.jpg",
+    "title": "3-BerneseMountainDogInGrass.jpg",
+    "author": "FriendlyToaster",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"
+  },
   "facts": {
     "size": "nagy",
     "origin": "Svájc",

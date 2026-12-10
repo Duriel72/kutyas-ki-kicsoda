@@ -3,6 +3,14 @@
   "name": {
     "hu": "Shiba inu"
   },
+  "image": {
+    "file": "images/shiba-inu.jpg",
+    "title": "Taka Shiba.jpg",
+    "author": "Takashiba at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+  },
   "facts": {
     "size": "kicsi",
     "origin": "Japán",

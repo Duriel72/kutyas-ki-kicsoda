@@ -3,6 +3,14 @@
   "name": {
     "hu": "Bernáthegyi"
   },
+  "image": {
+    "file": "images/bernathegyi.jpg",
+    "title": "Hummel Vedor vd Robandahoeve.jpg",
+    "author": "Blanky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg"
+  },
   "facts": {
     "size": "óriás",
     "origin": "Svájc",

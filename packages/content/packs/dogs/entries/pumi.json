@@ -3,6 +3,14 @@
   "name": {
     "hu": "Pumi"
   },
+  "image": {
+    "file": "images/pumi.jpg",
+    "title": "Pumi 2.jpg",
+    "author": "No machine-readable author provided. Caronna assumed (based on copyright claims).",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pumi_2.jpg"
+  },
   "facts": {
     "size": "közepes",
     "origin": "Magyarország",

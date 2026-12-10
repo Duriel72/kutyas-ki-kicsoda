@@ -3,6 +3,14 @@
   "name": {
     "hu": "Kuvasz"
   },
+  "image": {
+    "file": "images/kuvasz.jpg",
+    "title": "Kuvasz named Kan.jpg",
+    "author": "Erdelyi kopo",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kuvasz_named_Kan.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuvasz_named_Kan.jpg"
+  },
   "facts": {
     "size": "nagy",
     "origin": "Magyarország",

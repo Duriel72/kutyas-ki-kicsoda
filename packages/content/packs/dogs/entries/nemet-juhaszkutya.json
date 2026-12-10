@@ -3,6 +3,14 @@
   "name": {
     "hu": "Német juhászkutya"
   },
+  "image": {
+    "file": "images/nemet-juhaszkutya.jpg",
+    "title": "German Shepherd - DSC 0346 (10096362833).jpg",
+    "author": "gomagoti",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:German_Shepherd_-_DSC_0346_(10096362833).jpg"
+  },
   "facts": {
     "size": "nagy",
     "origin": "Németország",

@@ -3,6 +3,14 @@
   "name": {
     "hu": "Yorkshire terrier"
   },
+  "image": {
+    "file": "images/yorkshire-terrier.jpg",
+    "title": "(2 version) Grupp 3, YORKSHIRETERRIER, NO UCH SE UCH Oxzar Amazing Bel’s Toffy (24310212305).jpg",
+    "author": "Svenska Mässan from Sweden",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:(2_version)_Grupp_3,_YORKSHIRETERRIER,_NO_UCH_SE_UCH_Oxzar_Amazing_Bel%E2%80%99s_Toffy_(24310212305).jpg"
+  },
   "facts": {
     "size": "apró",
     "origin": "Anglia",

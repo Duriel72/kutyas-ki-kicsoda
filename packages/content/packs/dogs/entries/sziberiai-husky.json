@@ -3,6 +3,14 @@
   "name": {
     "hu": "Szibériai husky"
   },
+  "image": {
+    "file": "images/sziberiai-husky.jpg",
+    "title": "Husky L.jpg",
+    "author": "xJaM (talk · contribs)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+  },
   "facts": {
     "size": "közepes",
     "origin": "Oroszország (Szibéria)",

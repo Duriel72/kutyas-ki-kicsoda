@@ -3,6 +3,14 @@
   "name": {
     "hu": "Komondor"
   },
+  "image": {
+    "file": "images/komondor.jpg",
+    "title": "Komondor delvin.jpg",
+    "author": "Nikki68 at Russian Wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komondor_delvin.jpg"
+  },
   "facts": {
     "size": "óriás",
     "origin": "Magyarország",

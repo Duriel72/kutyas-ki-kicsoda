@@ -22,12 +22,24 @@ const UA = 'kikicsoda-content-fetch/0.1 (open source board game)';
 const sources = JSON.parse(readFileSync(join(root, 'scripts/image-sources.json'), 'utf8'))[packId];
 const packDir = join(root, 'packs', packId);
 
-const api = async (host, params) => {
-  const url = `https://${host}/w/api.php?` + new URLSearchParams({ format: 'json', formatversion: '2', ...params });
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`${host} ${res.status}`);
-  return res.json();
-};
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
+
+/** fetch with polite retries on HTTP 429 (Wikimedia rate limits), honouring Retry-After. */
+async function get(url) {
+  for (let attempt = 1; ; attempt++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (res.status !== 429 || attempt >= 8) {
+      if (!res.ok) throw new Error(`${new URL(url).host} ${res.status}`);
+      return res;
+    }
+    const wait = Number(res.headers.get('retry-after') || 10) * 1000 + 1000;
+    console.log(`  rate limited, waiting ${Math.round(wait / 1000)} s…`);
+    await sleep(wait);
+  }
+}
+
+const api = async (host, params) =>
+  (await get(`https://${host}/w/api.php?` + new URLSearchParams({ format: 'json', formatversion: '2', ...params }))).json();
 const stripHtml = (s = '') => s.replace(/<[^>]*>/g, '').replace(/\s+/g, ' ').trim();
 const FREE = /^(cc0|public domain|pd|cc by(-sa)? [\d.]+)/i;
 
@@ -68,8 +80,7 @@ for (const [id, src] of Object.entries(sources)) {
     if (!FREE.test(info.license)) throw new Error(`license not accepted: "${info.license}" (${title})`);
     const ext = /\.png$/i.test(info.thumb) ? 'png' : /\.webp$/i.test(info.thumb) ? 'webp' : 'jpg';
     const file = `images/${id}.${ext}`;
-    const img = await fetch(info.thumb, { headers: { 'User-Agent': UA } });
-    if (!img.ok) throw new Error(`download ${img.status}`);
+    const img = await get(info.thumb);
     writeFileSync(join(packDir, file), Buffer.from(await img.arrayBuffer()));
     entry.image = { file, title: info.title, author: info.author, license: info.license, licenseUrl: info.licenseUrl, sourceUrl: info.sourceUrl };
     const { id: _id, name, image, facts, ...rest } = entry;
@@ -79,6 +90,6 @@ for (const [id, src] of Object.entries(sources)) {
     failed++;
     console.error(`FAIL ${id}: ${e.message}`);
   }
-  await new Promise((r) => setTimeout(r, 300));
+  await sleep(1500);
 }
 process.exit(failed ? 1 : 0);

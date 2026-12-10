@@ -3,6 +3,14 @@
   "name": {
     "hu": "Border collie"
   },
+  "image": {
+    "file": "images/border-collie.jpg",
+    "title": "Border Collie 600.jpg",
+    "author": "ismeretlen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"
+  },
   "facts": {
     "size": "közepes",
     "origin": "Skócia és Anglia határvidéke",

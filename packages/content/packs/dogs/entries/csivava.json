@@ -3,6 +3,14 @@
   "name": {
     "hu": "Csivava"
   },
+  "image": {
+    "file": "images/csivava.jpg",
+    "title": "Chihuahua1 bvdb.jpg",
+    "author": "Bonnie van den Born, http://www.bonfoto.nl. The original uploader was Cwazi at Dutch Wikipedia.",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chihuahua1_bvdb.jpg"
+  },
   "facts": {
     "size": "apró",
     "origin": "Mexikó",

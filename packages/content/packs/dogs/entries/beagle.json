@@ -3,6 +3,14 @@
   "name": {
     "hu": "Beagle"
   },
+  "image": {
+    "file": "images/beagle.jpg",
+    "title": "Beagle 600.jpg",
+    "author": "ismeretlen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"
+  },
   "facts": {
     "size": "közepes",
     "origin": "Anglia",

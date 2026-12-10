@@ -1,0 +1,29 @@
+{
+  "id": "border-collie",
+  "name": {
+    "hu": "Border collie"
+  },
+  "image": {
+    "file": "images/border-collie.jpg",
+    "title": "Border Collie 600.jpg",
+    "author": "ismeretlen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Border_Collie_600.jpg"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Skócia és Anglia határvidéke",
+    "height": "46–56 cm",
+    "weight": "14–20 kg",
+    "coat": "közepes hosszú vagy rövid",
+    "colors": "leggyakrabban fekete-fehér",
+    "temperament": [
+      "nagyon okos",
+      "munkabíró",
+      "energikus"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Gyakran tartják a legokosabb fajtának: egy Chaser nevű border collie több mint 1000 tárgy nevét tanulta meg."
+  }
+}

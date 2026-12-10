@@ -1,0 +1,29 @@
+{
+  "id": "magyar-vizsla",
+  "name": {
+    "hu": "Magyar vizsla"
+  },
+  "image": {
+    "file": "images/magyar-vizsla.jpg",
+    "title": "Wyżeł węgierski gładkowłosy 500.jpg",
+    "author": "Pleple2000",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wy%C5%BCe%C5%82_w%C4%99gierski_g%C5%82adkow%C5%82osy_500.jpg"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Magyarország",
+    "height": "54–64 cm",
+    "weight": "20–30 kg",
+    "coat": "rövid, sima",
+    "colors": "zsemleszínű, rozsdás árnyalatú",
+    "temperament": [
+      "ragaszkodó",
+      "energikus",
+      "okos"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Annyira ragaszkodik a gazdájához, hogy tréfásan „tépőzáras kutyának” is hívják."
+  }
+}

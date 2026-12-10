@@ -1,0 +1,29 @@
+{
+  "id": "berni-pasztorkutya",
+  "name": {
+    "hu": "Berni pásztorkutya"
+  },
+  "image": {
+    "file": "images/berni-pasztorkutya.jpg",
+    "title": "3-BerneseMountainDogInGrass.jpg",
+    "author": "FriendlyToaster",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:3-BerneseMountainDogInGrass.jpg"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Svájc",
+    "height": "58–70 cm",
+    "weight": "35–55 kg",
+    "coat": "hosszú, dupla",
+    "colors": "háromszínű: fekete, fehér és rozsdabarna",
+    "temperament": [
+      "nyugodt",
+      "barátságos",
+      "hűséges"
+    ],
+    "lifespan": "7–10 év",
+    "trivia": "Régen kis kocsikat húzott, tejet és sajtot vitt a piacra."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "puli",
+  "name": {
+    "hu": "Puli"
+  },
+  "image": {
+    "file": "images/puli.jpg",
+    "title": "PuliBlack wb.jpg",
+    "author": "Original uploader was Elf at en.wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:PuliBlack_wb.jpg"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Magyarország",
+    "height": "36–45 cm",
+    "weight": "10–15 kg",
+    "coat": "hosszú, zsinóros",
+    "colors": "fekete, fakó vagy fehér",
+    "temperament": [
+      "éber",
+      "okos",
+      "játékos"
+    ],
+    "lifespan": "12–16 év",
+    "trivia": "Zsinóros bundája magától alakul ki; fürdetés után akár egy napig is tart, mire teljesen megszárad."
+  }
+}

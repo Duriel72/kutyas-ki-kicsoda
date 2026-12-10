@@ -1,0 +1,29 @@
+{
+  "id": "komondor",
+  "name": {
+    "hu": "Komondor"
+  },
+  "image": {
+    "file": "images/komondor.jpg",
+    "title": "Komondor delvin.jpg",
+    "author": "Nikki68 at Russian Wikipedia",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Komondor_delvin.jpg"
+  },
+  "facts": {
+    "size": "óriás",
+    "origin": "Magyarország",
+    "height": "65–80 cm",
+    "weight": "40–60 kg",
+    "coat": "nagyon hosszú, nemezes zsinórok",
+    "colors": "fehér",
+    "temperament": [
+      "védelmező",
+      "önálló",
+      "nyugodt"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Fehér bundájával beleolvadt a nyájba, így a farkas csak későn vette észre, hogy nem birkával van dolga."
+  }
+}

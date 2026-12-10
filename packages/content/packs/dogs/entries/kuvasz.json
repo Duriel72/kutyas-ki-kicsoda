@@ -1,0 +1,29 @@
+{
+  "id": "kuvasz",
+  "name": {
+    "hu": "Kuvasz"
+  },
+  "image": {
+    "file": "images/kuvasz.jpg",
+    "title": "Kuvasz named Kan.jpg",
+    "author": "Erdelyi kopo",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Kuvasz_named_Kan.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kuvasz_named_Kan.jpg"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Magyarország",
+    "height": "66–76 cm",
+    "weight": "35–52 kg",
+    "coat": "közepesen hosszú, hullámos",
+    "colors": "fehér",
+    "temperament": [
+      "hűséges",
+      "bátor",
+      "független"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Hófehér szőre alatt a bőre sötét, pigmentált."
+  }
+}

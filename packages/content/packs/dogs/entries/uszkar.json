@@ -1,0 +1,29 @@
+{
+  "id": "uszkar",
+  "name": {
+    "hu": "Uszkár"
+  },
+  "image": {
+    "file": "images/uszkar.jpg",
+    "title": "Full attention (8067543690).jpg",
+    "author": "Tim Wilson from Blaine, MN, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_attention_(8067543690).jpg"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Franciaország",
+    "height": "45–60 cm (a nagy uszkár)",
+    "weight": "20–30 kg",
+    "coat": "göndör, alig vedlik",
+    "colors": "fekete, fehér, barna, ezüst vagy barackszínű",
+    "temperament": [
+      "okos",
+      "elegáns",
+      "tanulékony"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Négy méretben létezik a toytól a nagyig; a híres frizura eredetileg úszás közben védte az ízületeit."
+  }
+}

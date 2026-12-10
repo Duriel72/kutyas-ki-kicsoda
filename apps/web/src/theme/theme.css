@@ -1,0 +1,32 @@
+/* Theme tokens. Change colours, fonts and radii here; components only use these variables. */
+:root {
+  --c-bg: #fff8ef;
+  --c-surface: #ffffff;
+  --c-text: #2d2118;
+  --c-muted: #7a6656;
+  --c-primary: #c8662b;
+  --c-primary-text: #ffffff;
+  --c-accent: #2f7d6d;
+  --c-danger: #b23a2e;
+  --c-flipped: #d8cfc6;
+  --c-border: #ead9c6;
+  --c-overlay: rgba(45, 33, 24, 0.55);
+  --radius: 14px;
+  --radius-sm: 8px;
+  --shadow: 0 2px 6px rgba(80, 50, 20, 0.15);
+  --font: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --gap: 8px;
+  --columns: 4;
+}
+@media (min-width: 600px) { :root { --columns: 6; --gap: 12px; } }
+@media (min-width: 1000px) { :root { --columns: 8; } }
+@media (prefers-color-scheme: dark) {
+  :root {
+    --c-bg: #1f1915;
+    --c-surface: #2c241e;
+    --c-text: #f5ebe0;
+    --c-muted: #b9a796;
+    --c-border: #47392e;
+    --c-flipped: #3a312a;
+  }
+}

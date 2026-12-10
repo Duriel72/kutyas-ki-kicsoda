@@ -1,0 +1,29 @@
+{
+  "id": "bernathegyi",
+  "name": {
+    "hu": "Bernáthegyi"
+  },
+  "image": {
+    "file": "images/bernathegyi.jpg",
+    "title": "Hummel Vedor vd Robandahoeve.jpg",
+    "author": "Blanky",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hummel_Vedor_vd_Robandahoeve.jpg"
+  },
+  "facts": {
+    "size": "óriás",
+    "origin": "Svájc",
+    "height": "65–90 cm",
+    "weight": "60–90 kg",
+    "coat": "rövid vagy hosszú",
+    "colors": "vörös-fehér",
+    "temperament": [
+      "szelíd",
+      "türelmes",
+      "nyugodt"
+    ],
+    "lifespan": "8–10 év",
+    "trivia": "A leghíresebb bernáthegyi, Barry, a 19. század elején több mint 40 embert mentett ki a hóból az Alpokban."
+  }
+}

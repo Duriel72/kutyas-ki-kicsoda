@@ -1,0 +1,29 @@
+{
+  "id": "sziberiai-husky",
+  "name": {
+    "hu": "Szibériai husky"
+  },
+  "image": {
+    "file": "images/sziberiai-husky.jpg",
+    "title": "Husky L.jpg",
+    "author": "xJaM (talk · contribs)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Husky_L.jpg"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Oroszország (Szibéria)",
+    "height": "51–60 cm",
+    "weight": "16–27 kg",
+    "coat": "dupla, nagyon sűrű",
+    "colors": "szürke-fehér, fekete-fehér vagy vörös-fehér",
+    "temperament": [
+      "barátságos",
+      "kalandvágyó",
+      "makacs"
+    ],
+    "lifespan": "12–14 év",
+    "trivia": "Gyakran kék, sőt két különböző színű szeme van, és inkább vonyít, mint ugat."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "golden-retriever",
+  "name": {
+    "hu": "Golden retriever"
+  },
+  "image": {
+    "file": "images/golden-retriever.jpg",
+    "title": "Golden Retriever Dukedestiny01 drvd.jpg",
+    "author": "Dukedestiny01.jpg: \"Janneke Vreugdenhil\" derivative work: Anka Friedrich ([[User talk:Ankaaswe Trix Friedrich|talk]])",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Golden_Retriever_Dukedestiny01_drvd.jpg"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Skócia",
+    "height": "51–61 cm",
+    "weight": "25–34 kg",
+    "coat": "hosszú, hullámos",
+    "colors": "aranysárga",
+    "temperament": [
+      "kedves",
+      "türelmes",
+      "tanulékony"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Olyan puhán tartja a szájában a zsákmányt, hogy egy nyers tojást is épen tud elhozni."
+  }
+}

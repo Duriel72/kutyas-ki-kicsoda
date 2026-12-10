@@ -1,0 +1,29 @@
+{
+  "id": "mopsz",
+  "name": {
+    "hu": "Mopsz"
+  },
+  "image": {
+    "file": "images/mopsz.jpg",
+    "title": "Mops oct09 cropped2.jpg",
+    "author": "Mops_oct09.jpg: Dagur Brynjólfsson from Hafnarfjordur, Iceland; derivative work: Anka Friedrich",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mops_oct09_cropped2.jpg"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Kína",
+    "height": "25–33 cm",
+    "weight": "6–8 kg",
+    "coat": "rövid, sima",
+    "colors": "fakó fekete maszkkal, vagy fekete",
+    "temperament": [
+      "vidám",
+      "kedves",
+      "bohókás"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Régen kínai császárok kedvence volt; a legenda szerint a homlokán lévő ráncok egy írásjelet formáznak."
+  }
+}

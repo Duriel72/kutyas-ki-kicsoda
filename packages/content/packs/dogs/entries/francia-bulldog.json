@@ -1,0 +1,29 @@
+{
+  "id": "francia-bulldog",
+  "name": {
+    "hu": "Francia bulldog"
+  },
+  "image": {
+    "file": "images/francia-bulldog.jpg",
+    "title": "2008-07-28 Dog at Frolick Field.jpg",
+    "author": "Ildar Sagdejev (Specious)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2008-07-28_Dog_at_Frolick_Field.jpg"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Franciaország",
+    "height": "27–35 cm",
+    "weight": "8–14 kg",
+    "coat": "rövid, sima",
+    "colors": "fakó, csíkos vagy fehér foltokkal",
+    "temperament": [
+      "vidám",
+      "kedves",
+      "nyugodt"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Jellegzetes, felálló „denevérfülei” vannak; a legtöbb francia bulldog nem tud úszni."
+  }
+}

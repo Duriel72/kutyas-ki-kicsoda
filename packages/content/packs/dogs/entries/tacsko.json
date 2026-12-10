@@ -1,0 +1,29 @@
+{
+  "id": "tacsko",
+  "name": {
+    "hu": "Tacskó"
+  },
+  "image": {
+    "file": "images/tacsko.jpg",
+    "title": "닥스훈트(단모종) (Dachshund (Short)).jpg",
+    "author": "Katemil94",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%8B%A5%EC%8A%A4%ED%9B%88%ED%8A%B8(%EB%8B%A8%EB%AA%A8%EC%A2%85)_(Dachshund_(Short)).jpg"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Németország",
+    "height": "20–27 cm",
+    "weight": "7–15 kg",
+    "coat": "rövid, hosszú vagy drótszőrű",
+    "colors": "vörös, fekete-cser vagy cifra",
+    "temperament": [
+      "bátor",
+      "makacs",
+      "kíváncsi"
+    ],
+    "lifespan": "12–16 év",
+    "trivia": "Hosszú, alacsony testét azért alakították ki, hogy be tudjon bújni a borz üregébe."
+  }
+}

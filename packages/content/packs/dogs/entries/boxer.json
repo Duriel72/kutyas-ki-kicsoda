@@ -1,0 +1,29 @@
+{
+  "id": "boxer",
+  "name": {
+    "hu": "Boxer"
+  },
+  "image": {
+    "file": "images/boxer.jpg",
+    "title": "Male fawn Boxer undocked.jpg",
+    "author": "Mood210",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Male_fawn_Boxer_undocked.jpg"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Németország",
+    "height": "53–63 cm",
+    "weight": "25–32 kg",
+    "coat": "rövid, sima",
+    "colors": "vörös vagy csíkos (tigriscsíkos), gyakran fehér jegyekkel",
+    "temperament": [
+      "játékos",
+      "energikus",
+      "védelmező"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Játék közben gyakran a mellső lábaival „bokszol”, innen is eredeztetik a nevét."
+  }
+}

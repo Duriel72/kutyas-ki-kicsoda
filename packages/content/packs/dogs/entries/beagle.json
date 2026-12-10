@@ -1,0 +1,29 @@
+{
+  "id": "beagle",
+  "name": {
+    "hu": "Beagle"
+  },
+  "image": {
+    "file": "images/beagle.jpg",
+    "title": "Beagle 600.jpg",
+    "author": "ismeretlen",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Beagle_600.jpg"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Anglia",
+    "height": "33–41 cm",
+    "weight": "9–14 kg",
+    "coat": "rövid, sűrű",
+    "colors": "háromszínű (fehér, fekete, barna) vagy kétszínű",
+    "temperament": [
+      "vidám",
+      "kíváncsi",
+      "falánk"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Kiváló orra miatt repülőtereken is dolgozik: a csomagokban elrejtett élelmiszert szimatolja ki."
+  }
+}

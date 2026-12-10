@@ -1,0 +1,29 @@
+{
+  "id": "welsh-corgi-pembroke",
+  "name": {
+    "hu": "Welsh corgi pembroke"
+  },
+  "image": {
+    "file": "images/welsh-corgi-pembroke.jpg",
+    "title": "Welsh Pembroke Corgi.jpg",
+    "author": "Dog breed facts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Welsh_Pembroke_Corgi.jpg"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Wales (Egyesült Királyság)",
+    "height": "25–30 cm",
+    "weight": "10–14 kg",
+    "coat": "közepes hosszú, dupla",
+    "colors": "vörös, fakó (sable) vagy háromszínű",
+    "temperament": [
+      "vidám",
+      "okos",
+      "éber"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "II. Erzsébet brit királynő élete során több mint 30 corgit tartott."
+  }
+}

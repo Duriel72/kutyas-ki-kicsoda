@@ -1,0 +1,29 @@
+{
+  "_comment": "Pack id -> entry id -> where the photo comes from. 'wikipedia' = English Wikipedia article whose lead image is used; 'commonsFile' (optional) overrides it with a specific Wikimedia Commons file.",
+  "dogs": {
+    "magyar-vizsla": { "wikipedia": "Vizsla" },
+    "puli": { "wikipedia": "Puli dog" },
+    "komondor": { "wikipedia": "Komondor" },
+    "kuvasz": { "wikipedia": "Kuvasz" },
+    "pumi": { "wikipedia": "Pumi dog" },
+    "mudi": { "wikipedia": "Mudi" },
+    "labrador-retriever": { "wikipedia": "Labrador Retriever" },
+    "golden-retriever": { "wikipedia": "Golden Retriever" },
+    "nemet-juhaszkutya": { "wikipedia": "German Shepherd" },
+    "tacsko": { "wikipedia": "Dachshund" },
+    "csivava": { "wikipedia": "Chihuahua (dog breed)" },
+    "mopsz": { "wikipedia": "Pug" },
+    "beagle": { "wikipedia": "Beagle" },
+    "border-collie": { "wikipedia": "Border Collie" },
+    "sziberiai-husky": { "wikipedia": "Siberian Husky" },
+    "uszkar": { "wikipedia": "Poodle" },
+    "dalmata": { "wikipedia": "Dalmatian dog" },
+    "bernathegyi": { "wikipedia": "St. Bernard (dog breed)" },
+    "boxer": { "wikipedia": "Boxer (dog breed)" },
+    "francia-bulldog": { "wikipedia": "French Bulldog" },
+    "yorkshire-terrier": { "wikipedia": "Yorkshire Terrier" },
+    "berni-pasztorkutya": { "wikipedia": "Bernese Mountain Dog" },
+    "welsh-corgi-pembroke": { "wikipedia": "Pembroke Welsh Corgi" },
+    "shiba-inu": { "wikipedia": "Shiba Inu" }
+  }
+}

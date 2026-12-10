@@ -1,0 +1,29 @@
+{
+  "id": "shiba-inu",
+  "name": {
+    "hu": "Shiba inu"
+  },
+  "image": {
+    "file": "images/shiba-inu.jpg",
+    "title": "Taka Shiba.jpg",
+    "author": "Takashiba at English Wikipedia",
+    "license": "Public domain",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taka_Shiba.jpg"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Japán",
+    "height": "35–41 cm",
+    "weight": "8–11 kg",
+    "coat": "rövid, dupla",
+    "colors": "vörös, fekete-cser vagy szezám",
+    "temperament": [
+      "független",
+      "öntudatos",
+      "tisztaságszerető"
+    ],
+    "lifespan": "13–16 év",
+    "trivia": "Japán egyik legősibb fajtája, és ő a híres internetes „doge” mém arca is."
+  }
+}

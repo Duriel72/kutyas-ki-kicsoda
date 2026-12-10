@@ -27,9 +27,19 @@ describe('startGame', () => {
     expect(s.packId).toBe('sample');
   });
 
-  it('is deterministic for the same seed and differs for another', () => {
-    expect(started(7).board).toEqual(started(7).board);
-    expect(started(7).board).not.toEqual(started(8).board);
+  it('keeps pack order in classic mode, so two phones show the same board', () => {
+    expect(started(7).board).toEqual(pool.slice(0, 24));
+    expect(started(8).board).toEqual(started(7).board);
+  });
+
+  it('a shuffling mode is deterministic per seed', () => {
+    const e = createEngine({
+      modes: [{ id: 'shuffled', boardSize: 12, shuffleBoard: true, secretSelection: { manual: true, random: true }, allowEliminatingSecret: true }],
+    });
+    const board = (seed: number) => must(e.dispatch(initialState(), { type: 'startGame', packId: 'x', cardIds: pool, seed })).board;
+    expect(board(7)).toHaveLength(12);
+    expect(board(7)).toEqual(board(7));
+    expect(board(7)).not.toEqual(board(8));
   });
 
   it('rejects a pool that is too small', () => {
@@ -82,7 +92,7 @@ describe('secret selection', () => {
     const seen = new Set<string>();
     for (let seed = 1; seed <= 300; seed++) {
       const s = must(engine.dispatch(started(seed), { type: 'randomSecret' }));
-      seen.add(String(s.board.indexOf(s.secretId!)));
+      seen.add(s.secretId!);
     }
     expect(seen.size).toBeGreaterThan(20);
   });

@@ -1,0 +1,21 @@
+{
+  "id": "uszkar",
+  "name": {
+    "hu": "Uszkár"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Franciaország",
+    "height": "45–60 cm (a nagy uszkár)",
+    "weight": "20–30 kg",
+    "coat": "göndör, alig vedlik",
+    "colors": "fekete, fehér, barna, ezüst vagy barackszínű",
+    "temperament": [
+      "okos",
+      "elegáns",
+      "tanulékony"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Négy méretben létezik a toytól a nagyig; a híres frizura eredetileg úszás közben védte az ízületeit."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "dalmata",
+  "name": {
+    "hu": "Dalmata"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Horvátország (Dalmácia)",
+    "height": "54–62 cm",
+    "weight": "24–32 kg",
+    "coat": "rövid, sima",
+    "colors": "fehér fekete vagy barna pöttyökkel",
+    "temperament": [
+      "energikus",
+      "barátságos",
+      "érzékeny"
+    ],
+    "lifespan": "11–13 év",
+    "trivia": "A kölykök teljesen fehéren születnek, a pöttyök csak néhány hét alatt jelennek meg."
+  }
+}

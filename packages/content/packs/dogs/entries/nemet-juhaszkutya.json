@@ -1,0 +1,21 @@
+{
+  "id": "nemet-juhaszkutya",
+  "name": {
+    "hu": "Német juhászkutya"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Németország",
+    "height": "55–65 cm",
+    "weight": "22–40 kg",
+    "coat": "közepes hosszú, dupla",
+    "colors": "fekete-cser (nyerges) vagy fekete",
+    "temperament": [
+      "bátor",
+      "okos",
+      "hűséges"
+    ],
+    "lifespan": "9–13 év",
+    "trivia": "Az egyik leggyakoribb rendőr-, mentő- és vakvezető kutya a világon."
+  }
+}

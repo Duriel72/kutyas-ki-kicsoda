@@ -1,0 +1,136 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "dogs/schema.json",
+  "title": "Kutyafajta (dogs pack entry)",
+  "type": "object",
+  "required": [
+    "id",
+    "name",
+    "facts",
+    "image"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "name": {
+      "type": "object",
+      "required": [
+        "hu"
+      ],
+      "properties": {
+        "hu": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": {
+        "type": "string"
+      }
+    },
+    "image": {
+      "type": "object",
+      "required": [
+        "file",
+        "author",
+        "license",
+        "licenseUrl",
+        "sourceUrl"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "file": {
+          "type": "string",
+          "pattern": "^images/[a-z0-9-]+\\.(jpg|jpeg|png|webp)$"
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "licenseUrl": {
+          "type": "string",
+          "pattern": "^https?://"
+        },
+        "sourceUrl": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "facts": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "size",
+        "origin",
+        "height",
+        "weight",
+        "coat",
+        "colors",
+        "temperament",
+        "lifespan",
+        "trivia"
+      ],
+      "properties": {
+        "size": {
+          "enum": [
+            "apró",
+            "kicsi",
+            "közepes",
+            "nagy",
+            "óriás"
+          ]
+        },
+        "origin": {
+          "type": "string",
+          "minLength": 1
+        },
+        "height": {
+          "type": "string",
+          "minLength": 1
+        },
+        "weight": {
+          "type": "string",
+          "minLength": 1
+        },
+        "coat": {
+          "type": "string",
+          "minLength": 1
+        },
+        "colors": {
+          "type": "string",
+          "minLength": 1
+        },
+        "temperament": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "lifespan": {
+          "type": "string",
+          "minLength": 1
+        },
+        "trivia": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  }
+}

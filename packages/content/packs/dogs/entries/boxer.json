@@ -1,0 +1,21 @@
+{
+  "id": "boxer",
+  "name": {
+    "hu": "Boxer"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Németország",
+    "height": "53–63 cm",
+    "weight": "25–32 kg",
+    "coat": "rövid, sima",
+    "colors": "vörös vagy csíkos (tigriscsíkos), gyakran fehér jegyekkel",
+    "temperament": [
+      "játékos",
+      "energikus",
+      "védelmező"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Játék közben gyakran a mellső lábaival „bokszol”, innen is eredeztetik a nevét."
+  }
+}

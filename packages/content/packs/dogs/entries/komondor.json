@@ -1,0 +1,21 @@
+{
+  "id": "komondor",
+  "name": {
+    "hu": "Komondor"
+  },
+  "facts": {
+    "size": "óriás",
+    "origin": "Magyarország",
+    "height": "65–80 cm",
+    "weight": "40–60 kg",
+    "coat": "nagyon hosszú, nemezes zsinórok",
+    "colors": "fehér",
+    "temperament": [
+      "védelmező",
+      "önálló",
+      "nyugodt"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Fehér bundájával beleolvadt a nyájba, így a farkas csak későn vette észre, hogy nem birkával van dolga."
+  }
+}

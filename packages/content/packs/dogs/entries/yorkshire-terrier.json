@@ -1,0 +1,21 @@
+{
+  "id": "yorkshire-terrier",
+  "name": {
+    "hu": "Yorkshire terrier"
+  },
+  "facts": {
+    "size": "apró",
+    "origin": "Anglia",
+    "height": "18–23 cm",
+    "weight": "legfeljebb 3,2 kg",
+    "coat": "hosszú, selymes",
+    "colors": "acélkék és cser",
+    "temperament": [
+      "bátor",
+      "élénk",
+      "ragaszkodó"
+    ],
+    "lifespan": "13–16 év",
+    "trivia": "Eredetileg patkányfogásra tartották textilgyárakban és bányákban."
+  }
+}

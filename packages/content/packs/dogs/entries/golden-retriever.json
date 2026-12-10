@@ -1,0 +1,21 @@
+{
+  "id": "golden-retriever",
+  "name": {
+    "hu": "Golden retriever"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Skócia",
+    "height": "51–61 cm",
+    "weight": "25–34 kg",
+    "coat": "hosszú, hullámos",
+    "colors": "aranysárga",
+    "temperament": [
+      "kedves",
+      "türelmes",
+      "tanulékony"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Olyan puhán tartja a szájában a zsákmányt, hogy egy nyers tojást is épen tud elhozni."
+  }
+}

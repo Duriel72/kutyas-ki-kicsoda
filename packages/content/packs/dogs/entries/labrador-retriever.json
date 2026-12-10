@@ -1,0 +1,21 @@
+{
+  "id": "labrador-retriever",
+  "name": {
+    "hu": "Labrador retriever"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Kanada (Új-Fundland), fajtává az Egyesült Királyságban vált",
+    "height": "55–62 cm",
+    "weight": "25–36 kg",
+    "coat": "rövid, sűrű, vízlepergető",
+    "colors": "fekete, sárga vagy csokoládébarna",
+    "temperament": [
+      "barátságos",
+      "türelmes",
+      "falánk"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Úszóhártyás mancsa és „vidraszerű” farka miatt kiváló úszó."
+  }
+}

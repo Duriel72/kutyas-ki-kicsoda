@@ -1,0 +1,21 @@
+{
+  "id": "berni-pasztorkutya",
+  "name": {
+    "hu": "Berni pásztorkutya"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Svájc",
+    "height": "58–70 cm",
+    "weight": "35–55 kg",
+    "coat": "hosszú, dupla",
+    "colors": "háromszínű: fekete, fehér és rozsdabarna",
+    "temperament": [
+      "nyugodt",
+      "barátságos",
+      "hűséges"
+    ],
+    "lifespan": "7–10 év",
+    "trivia": "Régen kis kocsikat húzott, tejet és sajtot vitt a piacra."
+  }
+}

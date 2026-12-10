@@ -1,0 +1,21 @@
+{
+  "id": "csivava",
+  "name": {
+    "hu": "Csivava"
+  },
+  "facts": {
+    "size": "apró",
+    "origin": "Mexikó",
+    "height": "15–23 cm",
+    "weight": "1,5–3 kg",
+    "coat": "rövid vagy hosszú",
+    "colors": "szinte bármilyen szín",
+    "temperament": [
+      "bátor",
+      "ragaszkodó",
+      "éber"
+    ],
+    "lifespan": "14–16 év",
+    "trivia": "A világ legkisebb kutyafajtája."
+  }
+}

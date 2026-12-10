@@ -1,0 +1,21 @@
+{
+  "id": "kuvasz",
+  "name": {
+    "hu": "Kuvasz"
+  },
+  "facts": {
+    "size": "nagy",
+    "origin": "Magyarország",
+    "height": "66–76 cm",
+    "weight": "35–52 kg",
+    "coat": "közepesen hosszú, hullámos",
+    "colors": "fehér",
+    "temperament": [
+      "hűséges",
+      "bátor",
+      "független"
+    ],
+    "lifespan": "10–12 év",
+    "trivia": "Hófehér szőre alatt a bőre sötét, pigmentált."
+  }
+}

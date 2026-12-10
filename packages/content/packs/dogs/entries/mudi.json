@@ -1,0 +1,21 @@
+{
+  "id": "mudi",
+  "name": {
+    "hu": "Mudi"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Magyarország",
+    "height": "38–47 cm",
+    "weight": "8–13 kg",
+    "coat": "rövid vagy közepes, hullámos",
+    "colors": "fekete, fakó, barna, cifra (márványos) vagy fehér",
+    "temperament": [
+      "okos",
+      "szorgalmas",
+      "éber"
+    ],
+    "lifespan": "12–14 év",
+    "trivia": "A világ egyik legritkább kutyafajtája; a 20. század elején különítették el a többi magyar pásztorkutyától."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "beagle",
+  "name": {
+    "hu": "Beagle"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Anglia",
+    "height": "33–41 cm",
+    "weight": "9–14 kg",
+    "coat": "rövid, sűrű",
+    "colors": "háromszínű (fehér, fekete, barna) vagy kétszínű",
+    "temperament": [
+      "vidám",
+      "kíváncsi",
+      "falánk"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Kiváló orra miatt repülőtereken is dolgozik: a csomagokban elrejtett élelmiszert szimatolja ki."
+  }
+}

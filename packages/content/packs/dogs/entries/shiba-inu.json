@@ -1,0 +1,21 @@
+{
+  "id": "shiba-inu",
+  "name": {
+    "hu": "Shiba inu"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Japán",
+    "height": "35–41 cm",
+    "weight": "8–11 kg",
+    "coat": "rövid, dupla",
+    "colors": "vörös, fekete-cser vagy szezám",
+    "temperament": [
+      "független",
+      "öntudatos",
+      "tisztaságszerető"
+    ],
+    "lifespan": "13–16 év",
+    "trivia": "Japán egyik legősibb fajtája, és ő a híres internetes „doge” mém arca is."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "magyar-vizsla",
+  "name": {
+    "hu": "Magyar vizsla"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Magyarország",
+    "height": "54–64 cm",
+    "weight": "20–30 kg",
+    "coat": "rövid, sima",
+    "colors": "zsemleszínű, rozsdás árnyalatú",
+    "temperament": [
+      "ragaszkodó",
+      "energikus",
+      "okos"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Annyira ragaszkodik a gazdájához, hogy tréfásan „tépőzáras kutyának” is hívják."
+  }
+}

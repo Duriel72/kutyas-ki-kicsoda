@@ -1,0 +1,103 @@
+{
+  "$schema": "../pack.schema.json",
+  "id": "dogs",
+  "schemaVersion": 1,
+  "title": {
+    "hu": "Kutyák"
+  },
+  "description": {
+    "hu": "24 kutyafajta, köztük a hat magyar pásztor- és vadászkutya."
+  },
+  "emoji": "🐶",
+  "entries": [
+    "magyar-vizsla",
+    "puli",
+    "komondor",
+    "kuvasz",
+    "pumi",
+    "mudi",
+    "labrador-retriever",
+    "golden-retriever",
+    "nemet-juhaszkutya",
+    "tacsko",
+    "csivava",
+    "mopsz",
+    "beagle",
+    "border-collie",
+    "sziberiai-husky",
+    "uszkar",
+    "dalmata",
+    "bernathegyi",
+    "boxer",
+    "francia-bulldog",
+    "yorkshire-terrier",
+    "berni-pasztorkutya",
+    "welsh-corgi-pembroke",
+    "shiba-inu"
+  ],
+  "factFields": [
+    {
+      "key": "size",
+      "label": {
+        "hu": "Méret"
+      },
+      "type": "text"
+    },
+    {
+      "key": "origin",
+      "label": {
+        "hu": "Származás"
+      },
+      "type": "text"
+    },
+    {
+      "key": "height",
+      "label": {
+        "hu": "Marmagasság"
+      },
+      "type": "text"
+    },
+    {
+      "key": "weight",
+      "label": {
+        "hu": "Testsúly"
+      },
+      "type": "text"
+    },
+    {
+      "key": "coat",
+      "label": {
+        "hu": "Szőrzet"
+      },
+      "type": "text"
+    },
+    {
+      "key": "colors",
+      "label": {
+        "hu": "Színek"
+      },
+      "type": "text"
+    },
+    {
+      "key": "temperament",
+      "label": {
+        "hu": "Jellem"
+      },
+      "type": "list"
+    },
+    {
+      "key": "lifespan",
+      "label": {
+        "hu": "Várható élettartam"
+      },
+      "type": "text"
+    },
+    {
+      "key": "trivia",
+      "label": {
+        "hu": "Érdekesség"
+      },
+      "type": "text"
+    }
+  ]
+}

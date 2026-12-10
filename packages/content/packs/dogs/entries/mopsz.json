@@ -1,0 +1,21 @@
+{
+  "id": "mopsz",
+  "name": {
+    "hu": "Mopsz"
+  },
+  "facts": {
+    "size": "kicsi",
+    "origin": "Kína",
+    "height": "25–33 cm",
+    "weight": "6–8 kg",
+    "coat": "rövid, sima",
+    "colors": "fakó fekete maszkkal, vagy fekete",
+    "temperament": [
+      "vidám",
+      "kedves",
+      "bohókás"
+    ],
+    "lifespan": "12–15 év",
+    "trivia": "Régen kínai császárok kedvence volt; a legenda szerint a homlokán lévő ráncok egy írásjelet formáznak."
+  }
+}

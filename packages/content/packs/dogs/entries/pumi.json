@@ -1,0 +1,21 @@
+{
+  "id": "pumi",
+  "name": {
+    "hu": "Pumi"
+  },
+  "facts": {
+    "size": "közepes",
+    "origin": "Magyarország",
+    "height": "38–47 cm",
+    "weight": "8–15 kg",
+    "coat": "göndör, kócos",
+    "colors": "szürke, fekete, fakó vagy fehér",
+    "temperament": [
+      "élénk",
+      "vidám",
+      "figyelmes"
+    ],
+    "lifespan": "12–14 év",
+    "trivia": "Felálló fülének hegye előrebillen, ettől mindig olyan, mintha kérdezne valamit."
+  }
+}
